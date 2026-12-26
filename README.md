@@ -198,7 +198,7 @@ Pesaing terbesar Kompas.id bukan hanya media berbayar lain, melainkan kebiasaan 
 - **Skrip Python:** Scraping, auto-balance & visualisasi Matplotlib ([src/01_scrape_and_balance.py](src/01_scrape_and_balance.py), [src/02_generate_charts.py](src/02_generate_charts.py))
 - **Dataset Seimbang:** [data/processed/ulasan_keluhan_balanced179_raw.csv](data/processed/ulasan_keluhan_balanced179_raw.csv) (1.253 keluhan)
 - **Tabel Audit Manual:** [data/processed/audit_manual_56_paywall_kompasid.csv](data/processed/audit_manual_56_paywall_kompasid.csv) (56 keluhan Paywall Kompas.id)
-- **Grafik Output:** 5 grafik resolusi tinggi (300 DPI) di folder `output/charts/`
+- **Grafik Output:** 5 grafik di folder `output/charts/`
 
 ```text
 .
